@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+struct Employee
+{
+    int empid;
+    char name[50];
+    float salary;
+};
+
+int main()
+{
+    struct Employee e;
+
+    printf("Enter Employee ID: ");
+    scanf("%d", &e.empid);
+
+    printf("Enter Employee Name: ");
+    scanf("%s", e.name);
+
+    printf("Enter Salary: ");
+    scanf("%f", &e.salary);
+
+    printf("\nEmployee Details\n");
+    printf("Employee ID: %d\n", e.empid);
+    printf("Name: %s\n", e.name);
+    printf("Salary: %.2f\n", e.salary);
+
+    return 0;
+}
+
+
+
+output
+Enter Employee ID: 201
+Enter Employee Name: Rahul
+Enter Salary: 35000
+
+Employee Details
+Employee ID: 201
+Name: Rahul
+Salary: 35000.00
