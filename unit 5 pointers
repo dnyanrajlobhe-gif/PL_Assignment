@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+    int a, b, sub;
+    int *p, *q;
+
+    printf("Enter first number: ");
+    scanf("%d", &a);
+
+    printf("Enter second number: ");
+    scanf("%d", &b);
+
+    p = &a;
+    q = &b;
+
+    sub = *p - *q;
+
+    printf("Subtraction = %d", sub);
+
+    return 0;
+}
+
+
+output
+Enter first number: 20
+Enter second number: 10
+Subtraction = 10
